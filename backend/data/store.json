@@ -1,0 +1,2963 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "name": "Admin User",
+      "email": "admin@cloudcommerce.com",
+      "passwordHash": "$2a$10$v0vLw6d2zG9h.y7p1R0p5.2x6N3L9B6eO2K8qZ3L9B6eO2K8qZ3L",
+      "role": "admin",
+      "address": {
+        "street": "100 Cloud Tech Blvd",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101",
+        "country": "USA"
+      },
+      "createdAt": "2026-01-10T08:00:00Z"
+    },
+    {
+      "id": "usr-shopper1",
+      "name": "Alex Johnson",
+      "email": "alex@example.com",
+      "passwordHash": "$2a$10$v0vLw6d2zG9h.y7p1R0p5.2x6N3L9B6eO2K8qZ3L9B6eO2K8qZ3L",
+      "role": "user",
+      "address": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zip": "97477",
+        "country": "USA"
+      },
+      "createdAt": "2026-01-15T12:00:00Z"
+    },
+    {
+      "id": "usr-shopper2",
+      "name": "Sarah Chen",
+      "email": "sarah@example.com",
+      "passwordHash": "$2a$10$v0vLw6d2zG9h.y7p1R0p5.2x6N3L9B6eO2K8qZ3L9B6eO2K8qZ3L",
+      "role": "user",
+      "address": {
+        "street": "456 Silicon Way",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95110",
+        "country": "USA"
+      },
+      "createdAt": "2026-02-01T09:30:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Sony WH-1000XM5 Wireless Noise-Canceling Headphones",
+      "category": "Audio",
+      "price": 398,
+      "originalPrice": 449.99,
+      "description": "Industry-leading noise canceling with two processors and 8 microphones. Exceptional sound quality with newly developed 30mm driver unit. Up to 30-hour battery life with quick charging.",
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+      "stock": 45,
+      "rating": 4.8,
+      "reviewCount": 1420,
+      "tags": [
+        "wireless",
+        "noise-canceling",
+        "bluetooth",
+        "sony",
+        "premium",
+        "audio",
+        "travel"
+      ],
+      "brand": "Sony",
+      "featured": true
+    },
+    {
+      "id": "prod-2",
+      "name": "Bose QuietComfort 45 Bluetooth Headphones",
+      "category": "Audio",
+      "price": 329,
+      "originalPrice": 349,
+      "description": "Iconic quiet, comfort, and sound. High-fidelity audio with volume-optimized active EQ. Aware mode lets outside sound in for situational awareness. 24 hours of battery life on a single charge.",
+      "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800&q=80",
+      "stock": 30,
+      "rating": 4.7,
+      "reviewCount": 890,
+      "tags": [
+        "bose",
+        "noise-canceling",
+        "bluetooth",
+        "audio",
+        "comfortable",
+        "wireless"
+      ],
+      "brand": "Bose",
+      "featured": false
+    },
+    {
+      "id": "prod-3",
+      "name": "Apple AirPods Pro (2nd Generation) with MagSafe Case",
+      "category": "Audio",
+      "price": 249,
+      "originalPrice": 269,
+      "description": "Up to 2x more active noise cancellation than previous gen. Adaptive Audio dynamically blends Transparency and Noise Cancellation. Personalized Spatial Audio with dynamic head tracking.",
+      "imageUrl": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=80",
+      "stock": 80,
+      "rating": 4.9,
+      "reviewCount": 3120,
+      "tags": [
+        "apple",
+        "airpods",
+        "in-ear",
+        "bluetooth",
+        "ios",
+        "magsafe",
+        "audio"
+      ],
+      "brand": "Apple",
+      "featured": true
+    },
+    {
+      "id": "prod-4",
+      "name": "Apple MacBook Pro 16\" M3 Max Chip 36GB Unified Memory",
+      "category": "Computing",
+      "price": 3499,
+      "originalPrice": 3699,
+      "description": "Supercharged by M3 Max with up to 16-core CPU and 40-core GPU. Liquid Retina XDR display with 1000 nits sustained brightness. Up to 22 hours of battery life for all-day creative workflows.",
+      "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80",
+      "stock": 15,
+      "rating": 4.9,
+      "reviewCount": 520,
+      "tags": [
+        "apple",
+        "macbook",
+        "m3",
+        "laptop",
+        "creative",
+        "pro",
+        "computing"
+      ],
+      "brand": "Apple",
+      "featured": true
+    },
+    {
+      "id": "prod-5",
+      "name": "Dell XPS 15 9530 Laptop Intel Core i9 32GB RAM 1TB SSD",
+      "category": "Computing",
+      "price": 2199,
+      "originalPrice": 2399,
+      "description": "Immersive 15.6-inch 3.5K OLED InfinityEdge touch display. Powered by 13th Gen Intel Core i9-13900H and NVIDIA GeForce RTX 4070. Precision-crafted CNC machined aluminum chassis.",
+      "imageUrl": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800&q=80",
+      "stock": 22,
+      "rating": 4.6,
+      "reviewCount": 410,
+      "tags": [
+        "dell",
+        "xps",
+        "intel",
+        "windows",
+        "laptop",
+        "oled",
+        "computing"
+      ],
+      "brand": "Dell",
+      "featured": false
+    },
+    {
+      "id": "prod-6",
+      "name": "Logitech MX Master 3S Wireless Performance Mouse",
+      "category": "Computing",
+      "price": 99.99,
+      "originalPrice": 109.99,
+      "description": "Quiet Clicks feel satisfying with 90% less click noise. 8K DPI any-surface tracking including glass. MagSpeed electromagnetic scrolling delivers remarkable speed and precision.",
+      "imageUrl": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&q=80",
+      "stock": 120,
+      "rating": 4.8,
+      "reviewCount": 4800,
+      "tags": [
+        "logitech",
+        "mouse",
+        "ergonomic",
+        "wireless",
+        "office",
+        "computing"
+      ],
+      "brand": "Logitech",
+      "featured": false
+    },
+    {
+      "id": "prod-7",
+      "name": "Samsung Galaxy S24 Ultra 512GB Titanium Gray",
+      "category": "Smartphones",
+      "price": 1299.99,
+      "originalPrice": 1419.99,
+      "description": "Unleash Galaxy AI with Circle to Search, Live Translate, and Note Assist. 200MP main camera with 5x optical zoom and titanium frame. Dynamic AMOLED 2X display with anti-reflective Gorilla Armor.",
+      "imageUrl": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&q=80",
+      "stock": 55,
+      "rating": 4.7,
+      "reviewCount": 1650,
+      "tags": [
+        "samsung",
+        "galaxy",
+        "android",
+        "ai",
+        "smartphone",
+        "camera",
+        "5g"
+      ],
+      "brand": "Samsung",
+      "featured": true
+    },
+    {
+      "id": "prod-8",
+      "name": "Apple iPhone 15 Pro Max 256GB Natural Titanium",
+      "category": "Smartphones",
+      "price": 1199,
+      "originalPrice": 1199,
+      "description": "Forged in aerospace-grade titanium with textured matte glass back. Powered by the breakthrough A17 Pro chip for next-level mobile gaming. Pro camera system with 5x Telephoto lens.",
+      "imageUrl": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800&q=80",
+      "stock": 40,
+      "rating": 4.8,
+      "reviewCount": 2840,
+      "tags": [
+        "apple",
+        "iphone",
+        "ios",
+        "titanium",
+        "smartphone",
+        "5g"
+      ],
+      "brand": "Apple",
+      "featured": true
+    },
+    {
+      "id": "prod-9",
+      "name": "Apple Watch Ultra 2 GPS + Cellular 49mm Titanium",
+      "category": "Wearables",
+      "price": 799,
+      "originalPrice": 829,
+      "description": "The ultimate sports and adventure watch. Brightest Apple display at 3000 nits. Precision dual-frequency GPS, customizable Action button, and up to 72 hours of battery life in Low Power Mode.",
+      "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+      "stock": 28,
+      "rating": 4.9,
+      "reviewCount": 920,
+      "tags": [
+        "apple",
+        "smartwatch",
+        "fitness",
+        "gps",
+        "wearable",
+        "titanium",
+        "sports"
+      ],
+      "brand": "Apple",
+      "featured": false
+    },
+    {
+      "id": "prod-10",
+      "name": "Garmin Fenix 7X Pro Solar Multisport GPS Watch",
+      "category": "Wearables",
+      "price": 899.99,
+      "originalPrice": 949.99,
+      "description": "Power Sapphire solar charging lens provides up to 37 days of battery life in smartwatch mode. Built-in LED flashlight with variable intensities and red safety light. Advanced training metrics.",
+      "imageUrl": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80",
+      "stock": 18,
+      "rating": 4.8,
+      "reviewCount": 460,
+      "tags": [
+        "garmin",
+        "smartwatch",
+        "solar",
+        "gps",
+        "multisport",
+        "outdoor",
+        "wearable"
+      ],
+      "brand": "Garmin",
+      "featured": false
+    },
+    {
+      "id": "prod-11",
+      "name": "Sony PlayStation 5 Slim Digital Console 1TB SSD",
+      "category": "Gaming",
+      "price": 449.99,
+      "originalPrice": 499.99,
+      "description": "Experience lightning-fast loading with an ultra-high speed SSD, deeper immersion with haptic feedback, adaptive triggers, and 3D Audio. Slim design packing stunning 4K gaming graphics.",
+      "imageUrl": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800&q=80",
+      "stock": 35,
+      "rating": 4.9,
+      "reviewCount": 5120,
+      "tags": [
+        "sony",
+        "playstation",
+        "ps5",
+        "gaming",
+        "console",
+        "4k",
+        "controller"
+      ],
+      "brand": "Sony",
+      "featured": true
+    },
+    {
+      "id": "prod-12",
+      "name": "Nintendo Switch OLED Model with White Joy-Con",
+      "category": "Gaming",
+      "price": 349.99,
+      "originalPrice": 349.99,
+      "description": "Vibrant 7-inch OLED screen with vivid colors and crisp contrast. Wide adjustable stand, enhanced audio in handheld and tabletop modes, and 64GB of internal storage.",
+      "imageUrl": "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=800&q=80",
+      "stock": 60,
+      "rating": 4.8,
+      "reviewCount": 3890,
+      "tags": [
+        "nintendo",
+        "switch",
+        "oled",
+        "gaming",
+        "portable",
+        "console"
+      ],
+      "brand": "Nintendo",
+      "featured": false
+    },
+    {
+      "id": "prod-13",
+      "name": "Amazon Echo Studio Smart Speaker with Dolby Atmos",
+      "category": "Smart Home",
+      "price": 199.99,
+      "originalPrice": 229.99,
+      "description": "Immersive audio with 5 speakers producing powerful bass, dynamic midrange, and crisp highs. Automatically senses the acoustics of your space and fine-tunes playback for optimal sound.",
+      "imageUrl": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=800&q=80",
+      "stock": 75,
+      "rating": 4.6,
+      "reviewCount": 1840,
+      "tags": [
+        "amazon",
+        "echo",
+        "alexa",
+        "speaker",
+        "dolby",
+        "smart-home",
+        "audio"
+      ],
+      "brand": "Amazon",
+      "featured": false
+    },
+    {
+      "id": "prod-14",
+      "name": "Philips Hue White and Color Ambiance Starter Kit (4 A19 Bulbs)",
+      "category": "Smart Home",
+      "price": 179.99,
+      "originalPrice": 199.99,
+      "description": "Transform your home with 16 million colors and shades of white light. Sync lights with music, TV and games. Includes 4 smart LED bulbs and Hue Bridge for seamless smart home control.",
+      "imageUrl": "https://images.unsplash.com/photo-1550524514-9b5962b10f84?w=800&q=80",
+      "stock": 50,
+      "rating": 4.7,
+      "reviewCount": 1220,
+      "tags": [
+        "philips",
+        "hue",
+        "lighting",
+        "rgb",
+        "smart-home",
+        "iot",
+        "alexa"
+      ],
+      "brand": "Philips",
+      "featured": false
+    },
+    {
+      "id": "prod-15",
+      "name": "Anker 737 Power Bank (PowerCore 24K) 140W Ultra-Fast",
+      "category": "Accessories",
+      "price": 139.99,
+      "originalPrice": 159.99,
+      "description": "Equipped with the latest Power Delivery 3.1 and bi-directional technology to quickly recharge the portable charger or get a 140W ultra-powerful charge for laptops and phones.",
+      "imageUrl": "https://images.unsplash.com/photo-1609592424368-23bb410298a0?w=800&q=80",
+      "stock": 95,
+      "rating": 4.8,
+      "reviewCount": 2400,
+      "tags": [
+        "anker",
+        "power-bank",
+        "charger",
+        "battery",
+        "usb-c",
+        "travel",
+        "accessories"
+      ],
+      "brand": "Anker",
+      "featured": false
+    },
+    {
+      "id": "prod-16",
+      "name": "Keychron Q1 Pro Wireless Custom Mechanical Keyboard",
+      "category": "Computing",
+      "price": 199,
+      "originalPrice": 219,
+      "description": "75% layout QMK/VIA wireless custom mechanical keyboard engineered with full CNC machined aluminum body, double-gasket design, screw-in stabs, and hot-swappable switches.",
+      "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&q=80",
+      "stock": 32,
+      "rating": 4.9,
+      "reviewCount": 780,
+      "tags": [
+        "keychron",
+        "keyboard",
+        "mechanical",
+        "wireless",
+        "gaming",
+        "typing",
+        "computing"
+      ],
+      "brand": "Keychron",
+      "featured": true
+    }
+  ],
+  "cartItems": [
+    {
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "qty": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1795716504433",
+      "userId": "usr-shopper2",
+      "total": 449.98,
+      "status": "Processing",
+      "items": [
+        {
+          "productId": "prod-6",
+          "name": "Logitech MX Master 3S Wireless Performance Mouse",
+          "qty": 1,
+          "unitPrice": 99.99
+        },
+        {
+          "productId": "prod-12",
+          "name": "Nintendo Switch OLED Model with White Joy-Con",
+          "qty": 1,
+          "unitPrice": 349.99
+        }
+      ],
+      "shippingAddress": {
+        "street": "456 Silicon Way",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95110",
+        "country": "USA"
+      },
+      "paymentMethod": "UPI / Digital Wallet",
+      "createdAt": "2026-11-26T18:08:24.433Z"
+    },
+    {
+      "id": "ord-1795716244947",
+      "userId": "sess-9z4dxiu-1795716136950",
+      "total": 449.99,
+      "status": "Processing",
+      "items": [
+        {
+          "productId": "prod-11",
+          "name": "Sony PlayStation 5 Slim Digital Console 1TB SSD",
+          "qty": 1,
+          "unitPrice": 449.99
+        }
+      ],
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zip": "97477",
+        "country": "USA"
+      },
+      "paymentMethod": "Credit Card (Simulated)",
+      "createdAt": "2026-11-26T18:04:04.947Z"
+    },
+    {
+      "id": "ord-1001",
+      "userId": "usr-shopper1",
+      "total": 398,
+      "status": "Delivered",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Sony WH-1000XM5",
+          "qty": 1,
+          "unitPrice": 398
+        }
+      ],
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zip": "97477"
+      },
+      "paymentMethod": "Credit Card (Simulated)",
+      "createdAt": "2026-02-10T14:22:00Z"
+    },
+    {
+      "id": "ord-1002",
+      "userId": "usr-shopper2",
+      "total": 1498.99,
+      "status": "Shipped",
+      "items": [
+        {
+          "productId": "prod-7",
+          "name": "Samsung Galaxy S24 Ultra",
+          "qty": 1,
+          "unitPrice": 1299.99
+        },
+        {
+          "productId": "prod-16",
+          "name": "Keychron Q1 Pro",
+          "qty": 1,
+          "unitPrice": 199
+        }
+      ],
+      "shippingAddress": {
+        "street": "456 Silicon Way",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95110"
+      },
+      "paymentMethod": "UPI / Digital Wallet",
+      "createdAt": "2026-02-18T10:15:00Z"
+    },
+    {
+      "id": "ord-1003",
+      "userId": "usr-shopper1",
+      "total": 449.99,
+      "status": "Processing",
+      "items": [
+        {
+          "productId": "prod-11",
+          "name": "Sony PlayStation 5 Slim",
+          "qty": 1,
+          "unitPrice": 449.99
+        }
+      ],
+      "shippingAddress": {
+        "street": "742 Evergreen Terrace",
+        "city": "Springfield",
+        "state": "OR",
+        "zip": "97477"
+      },
+      "paymentMethod": "Credit Card (Simulated)",
+      "createdAt": "2026-02-22T19:40:00Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-1",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-19T05:39:57.614Z"
+    },
+    {
+      "id": "ev-2",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-19T06:39:57.614Z"
+    },
+    {
+      "id": "ev-3",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-19T07:39:57.614Z"
+    },
+    {
+      "id": "ev-4",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-19T08:39:57.614Z"
+    },
+    {
+      "id": "ev-5",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-19T09:39:57.614Z"
+    },
+    {
+      "id": "ev-6",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-19T10:39:57.614Z"
+    },
+    {
+      "id": "ev-7",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-19T11:39:57.614Z"
+    },
+    {
+      "id": "ev-8",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-19T12:39:57.614Z"
+    },
+    {
+      "id": "ev-9",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-19T13:39:57.614Z"
+    },
+    {
+      "id": "ev-10",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-19T14:39:57.614Z"
+    },
+    {
+      "id": "ev-11",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-19T15:39:57.614Z"
+    },
+    {
+      "id": "ev-12",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-19T16:39:57.614Z"
+    },
+    {
+      "id": "ev-13",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-19T17:39:57.614Z"
+    },
+    {
+      "id": "ev-14",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-19T18:39:57.614Z"
+    },
+    {
+      "id": "ev-15",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-19T19:39:57.614Z"
+    },
+    {
+      "id": "ev-16",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-19T20:39:57.614Z"
+    },
+    {
+      "id": "ev-17",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-19T21:39:57.614Z"
+    },
+    {
+      "id": "ev-18",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-19T22:39:57.614Z"
+    },
+    {
+      "id": "ev-19",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-19T23:39:57.614Z"
+    },
+    {
+      "id": "ev-20",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-20T00:39:57.614Z"
+    },
+    {
+      "id": "ev-21",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-20T01:39:57.614Z"
+    },
+    {
+      "id": "ev-22",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-20T02:39:57.614Z"
+    },
+    {
+      "id": "ev-23",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-20T03:39:57.614Z"
+    },
+    {
+      "id": "ev-24",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-20T04:39:57.614Z"
+    },
+    {
+      "id": "ev-25",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-20T05:39:57.614Z"
+    },
+    {
+      "id": "ev-26",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-20T06:39:57.614Z"
+    },
+    {
+      "id": "ev-27",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-20T07:39:57.614Z"
+    },
+    {
+      "id": "ev-28",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-20T08:39:57.614Z"
+    },
+    {
+      "id": "ev-29",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-20T09:39:57.614Z"
+    },
+    {
+      "id": "ev-30",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-20T10:39:57.614Z"
+    },
+    {
+      "id": "ev-31",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-20T11:39:57.614Z"
+    },
+    {
+      "id": "ev-32",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-20T12:39:57.614Z"
+    },
+    {
+      "id": "ev-33",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-20T13:39:57.614Z"
+    },
+    {
+      "id": "ev-34",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-20T14:39:57.614Z"
+    },
+    {
+      "id": "ev-35",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-20T15:39:57.614Z"
+    },
+    {
+      "id": "ev-36",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-20T16:39:57.614Z"
+    },
+    {
+      "id": "ev-37",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-20T17:39:57.614Z"
+    },
+    {
+      "id": "ev-38",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-20T18:39:57.614Z"
+    },
+    {
+      "id": "ev-39",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-20T19:39:57.614Z"
+    },
+    {
+      "id": "ev-40",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-20T20:39:57.614Z"
+    },
+    {
+      "id": "ev-41",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-20T21:39:57.614Z"
+    },
+    {
+      "id": "ev-42",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-20T22:39:57.614Z"
+    },
+    {
+      "id": "ev-43",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-20T23:39:57.614Z"
+    },
+    {
+      "id": "ev-44",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-21T00:39:57.614Z"
+    },
+    {
+      "id": "ev-45",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-21T01:39:57.614Z"
+    },
+    {
+      "id": "ev-46",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-21T02:39:57.614Z"
+    },
+    {
+      "id": "ev-47",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-21T03:39:57.614Z"
+    },
+    {
+      "id": "ev-48",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-21T04:39:57.614Z"
+    },
+    {
+      "id": "ev-49",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-21T05:39:57.614Z"
+    },
+    {
+      "id": "ev-50",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-21T06:39:57.614Z"
+    },
+    {
+      "id": "ev-51",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-21T07:39:57.614Z"
+    },
+    {
+      "id": "ev-52",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-21T08:39:57.614Z"
+    },
+    {
+      "id": "ev-53",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-21T09:39:57.614Z"
+    },
+    {
+      "id": "ev-54",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-21T10:39:57.614Z"
+    },
+    {
+      "id": "ev-55",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-21T11:39:57.614Z"
+    },
+    {
+      "id": "ev-56",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-21T12:39:57.614Z"
+    },
+    {
+      "id": "ev-57",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-21T13:39:57.614Z"
+    },
+    {
+      "id": "ev-58",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-21T14:39:57.614Z"
+    },
+    {
+      "id": "ev-59",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-21T15:39:57.614Z"
+    },
+    {
+      "id": "ev-60",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-21T16:39:57.614Z"
+    },
+    {
+      "id": "ev-61",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-21T17:39:57.614Z"
+    },
+    {
+      "id": "ev-62",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-21T18:39:57.614Z"
+    },
+    {
+      "id": "ev-63",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-21T19:39:57.614Z"
+    },
+    {
+      "id": "ev-64",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-21T20:39:57.614Z"
+    },
+    {
+      "id": "ev-65",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-21T21:39:57.614Z"
+    },
+    {
+      "id": "ev-66",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-21T22:39:57.614Z"
+    },
+    {
+      "id": "ev-67",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-21T23:39:57.614Z"
+    },
+    {
+      "id": "ev-68",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-22T00:39:57.614Z"
+    },
+    {
+      "id": "ev-69",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-22T01:39:57.614Z"
+    },
+    {
+      "id": "ev-70",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-22T02:39:57.614Z"
+    },
+    {
+      "id": "ev-71",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-22T03:39:57.614Z"
+    },
+    {
+      "id": "ev-72",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-22T04:39:57.614Z"
+    },
+    {
+      "id": "ev-73",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-22T05:39:57.614Z"
+    },
+    {
+      "id": "ev-74",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-22T06:39:57.614Z"
+    },
+    {
+      "id": "ev-75",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-22T07:39:57.614Z"
+    },
+    {
+      "id": "ev-76",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-22T08:39:57.614Z"
+    },
+    {
+      "id": "ev-77",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-22T09:39:57.614Z"
+    },
+    {
+      "id": "ev-78",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-22T10:39:57.614Z"
+    },
+    {
+      "id": "ev-79",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-22T11:39:57.614Z"
+    },
+    {
+      "id": "ev-80",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-22T12:39:57.614Z"
+    },
+    {
+      "id": "ev-81",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-22T13:39:57.614Z"
+    },
+    {
+      "id": "ev-82",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-22T14:39:57.614Z"
+    },
+    {
+      "id": "ev-83",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-22T15:39:57.614Z"
+    },
+    {
+      "id": "ev-84",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-22T16:39:57.614Z"
+    },
+    {
+      "id": "ev-85",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-22T17:39:57.614Z"
+    },
+    {
+      "id": "ev-86",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-22T18:39:57.614Z"
+    },
+    {
+      "id": "ev-87",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-22T19:39:57.614Z"
+    },
+    {
+      "id": "ev-88",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-22T20:39:57.614Z"
+    },
+    {
+      "id": "ev-89",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-22T21:39:57.614Z"
+    },
+    {
+      "id": "ev-90",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-22T22:39:57.614Z"
+    },
+    {
+      "id": "ev-91",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-22T23:39:57.614Z"
+    },
+    {
+      "id": "ev-92",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-23T00:39:57.614Z"
+    },
+    {
+      "id": "ev-93",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-23T01:39:57.614Z"
+    },
+    {
+      "id": "ev-94",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-23T02:39:57.614Z"
+    },
+    {
+      "id": "ev-95",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-23T03:39:57.614Z"
+    },
+    {
+      "id": "ev-96",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-23T04:39:57.614Z"
+    },
+    {
+      "id": "ev-97",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-23T05:39:57.614Z"
+    },
+    {
+      "id": "ev-98",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-23T06:39:57.614Z"
+    },
+    {
+      "id": "ev-99",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-23T07:39:57.614Z"
+    },
+    {
+      "id": "ev-100",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-23T08:39:57.614Z"
+    },
+    {
+      "id": "ev-101",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-23T09:39:57.614Z"
+    },
+    {
+      "id": "ev-102",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-23T10:39:57.614Z"
+    },
+    {
+      "id": "ev-103",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-23T11:39:57.614Z"
+    },
+    {
+      "id": "ev-104",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-23T12:39:57.614Z"
+    },
+    {
+      "id": "ev-105",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-23T13:39:57.614Z"
+    },
+    {
+      "id": "ev-106",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-23T14:39:57.614Z"
+    },
+    {
+      "id": "ev-107",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-23T15:39:57.614Z"
+    },
+    {
+      "id": "ev-108",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-23T16:39:57.614Z"
+    },
+    {
+      "id": "ev-109",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-23T17:39:57.614Z"
+    },
+    {
+      "id": "ev-110",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-23T18:39:57.614Z"
+    },
+    {
+      "id": "ev-111",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-23T19:39:57.614Z"
+    },
+    {
+      "id": "ev-112",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-23T20:39:57.614Z"
+    },
+    {
+      "id": "ev-113",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-23T21:39:57.614Z"
+    },
+    {
+      "id": "ev-114",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-23T22:39:57.614Z"
+    },
+    {
+      "id": "ev-115",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-23T23:39:57.614Z"
+    },
+    {
+      "id": "ev-116",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-24T00:39:57.614Z"
+    },
+    {
+      "id": "ev-117",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-24T01:39:57.614Z"
+    },
+    {
+      "id": "ev-118",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-24T02:39:57.614Z"
+    },
+    {
+      "id": "ev-119",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-24T03:39:57.614Z"
+    },
+    {
+      "id": "ev-120",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-24T04:39:57.614Z"
+    },
+    {
+      "id": "ev-121",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-24T05:39:57.614Z"
+    },
+    {
+      "id": "ev-122",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-24T06:39:57.614Z"
+    },
+    {
+      "id": "ev-123",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-24T07:39:57.614Z"
+    },
+    {
+      "id": "ev-124",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-24T08:39:57.614Z"
+    },
+    {
+      "id": "ev-125",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-24T09:39:57.614Z"
+    },
+    {
+      "id": "ev-126",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-24T10:39:57.614Z"
+    },
+    {
+      "id": "ev-127",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-24T11:39:57.614Z"
+    },
+    {
+      "id": "ev-128",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-24T12:39:57.614Z"
+    },
+    {
+      "id": "ev-129",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-24T13:39:57.614Z"
+    },
+    {
+      "id": "ev-130",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-24T14:39:57.614Z"
+    },
+    {
+      "id": "ev-131",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-24T15:39:57.614Z"
+    },
+    {
+      "id": "ev-132",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-24T16:39:57.614Z"
+    },
+    {
+      "id": "ev-133",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-24T17:39:57.614Z"
+    },
+    {
+      "id": "ev-134",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-24T18:39:57.614Z"
+    },
+    {
+      "id": "ev-135",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-24T19:39:57.614Z"
+    },
+    {
+      "id": "ev-136",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-24T20:39:57.614Z"
+    },
+    {
+      "id": "ev-137",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-24T21:39:57.614Z"
+    },
+    {
+      "id": "ev-138",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-24T22:39:57.614Z"
+    },
+    {
+      "id": "ev-139",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-24T23:39:57.614Z"
+    },
+    {
+      "id": "ev-140",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-25T00:39:57.614Z"
+    },
+    {
+      "id": "ev-141",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-25T01:39:57.614Z"
+    },
+    {
+      "id": "ev-142",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-25T02:39:57.614Z"
+    },
+    {
+      "id": "ev-143",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-25T03:39:57.614Z"
+    },
+    {
+      "id": "ev-144",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-25T04:39:57.614Z"
+    },
+    {
+      "id": "ev-145",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-25T05:39:57.614Z"
+    },
+    {
+      "id": "ev-146",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-25T06:39:57.614Z"
+    },
+    {
+      "id": "ev-147",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-25T07:39:57.614Z"
+    },
+    {
+      "id": "ev-148",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-25T08:39:57.614Z"
+    },
+    {
+      "id": "ev-149",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-25T09:39:57.614Z"
+    },
+    {
+      "id": "ev-150",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-25T10:39:57.614Z"
+    },
+    {
+      "id": "ev-151",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-25T11:39:57.614Z"
+    },
+    {
+      "id": "ev-152",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-25T12:39:57.614Z"
+    },
+    {
+      "id": "ev-153",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-25T13:39:57.614Z"
+    },
+    {
+      "id": "ev-154",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-25T14:39:57.614Z"
+    },
+    {
+      "id": "ev-155",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-25T15:39:57.614Z"
+    },
+    {
+      "id": "ev-156",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-25T16:39:57.614Z"
+    },
+    {
+      "id": "ev-157",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-25T17:39:57.614Z"
+    },
+    {
+      "id": "ev-158",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-25T18:39:57.614Z"
+    },
+    {
+      "id": "ev-159",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-25T19:39:57.614Z"
+    },
+    {
+      "id": "ev-160",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-25T20:39:57.614Z"
+    },
+    {
+      "id": "ev-161",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-25T21:39:57.614Z"
+    },
+    {
+      "id": "ev-162",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-25T22:39:57.614Z"
+    },
+    {
+      "id": "ev-163",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-25T23:39:57.614Z"
+    },
+    {
+      "id": "ev-164",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-26T00:39:57.614Z"
+    },
+    {
+      "id": "ev-165",
+      "userId": "usr-shopper1",
+      "productId": "prod-5",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-26T01:39:57.614Z"
+    },
+    {
+      "id": "ev-166",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-26T02:39:57.614Z"
+    },
+    {
+      "id": "ev-167",
+      "userId": "usr-shopper1",
+      "productId": "prod-7",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-26T03:39:57.614Z"
+    },
+    {
+      "id": "ev-168",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-26T04:39:57.614Z"
+    },
+    {
+      "id": "ev-169",
+      "userId": "usr-shopper1",
+      "productId": "prod-9",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-26T05:39:57.614Z"
+    },
+    {
+      "id": "ev-170",
+      "userId": "usr-shopper2",
+      "productId": "prod-10",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-26T06:39:57.614Z"
+    },
+    {
+      "id": "ev-171",
+      "userId": "usr-shopper1",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-1",
+      "ts": "2026-11-26T07:39:57.614Z"
+    },
+    {
+      "id": "ev-172",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "view",
+      "sessionId": "sess-2",
+      "ts": "2026-11-26T08:39:57.614Z"
+    },
+    {
+      "id": "ev-173",
+      "userId": "usr-shopper1",
+      "productId": "prod-13",
+      "type": "view",
+      "sessionId": "sess-3",
+      "ts": "2026-11-26T09:39:57.614Z"
+    },
+    {
+      "id": "ev-174",
+      "userId": "usr-shopper2",
+      "productId": "prod-14",
+      "type": "add_to_cart",
+      "sessionId": "sess-4",
+      "ts": "2026-11-26T10:39:57.614Z"
+    },
+    {
+      "id": "ev-175",
+      "userId": "usr-shopper1",
+      "productId": "prod-15",
+      "type": "purchase",
+      "sessionId": "sess-5",
+      "ts": "2026-11-26T11:39:57.614Z"
+    },
+    {
+      "id": "ev-176",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "view",
+      "sessionId": "sess-6",
+      "ts": "2026-11-26T12:39:57.614Z"
+    },
+    {
+      "id": "ev-177",
+      "userId": "usr-shopper1",
+      "productId": "prod-1",
+      "type": "view",
+      "sessionId": "sess-7",
+      "ts": "2026-11-26T13:39:57.614Z"
+    },
+    {
+      "id": "ev-178",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "view",
+      "sessionId": "sess-8",
+      "ts": "2026-11-26T14:39:57.614Z"
+    },
+    {
+      "id": "ev-179",
+      "userId": "usr-shopper1",
+      "productId": "prod-3",
+      "type": "add_to_cart",
+      "sessionId": "sess-9",
+      "ts": "2026-11-26T15:39:57.614Z"
+    },
+    {
+      "id": "ev-180",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "purchase",
+      "sessionId": "sess-10",
+      "ts": "2026-11-26T16:39:57.614Z"
+    },
+    {
+      "id": "ev-1795715365216-817",
+      "ts": "2026-11-26T17:49:25.216Z",
+      "userId": "anonymous",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "session-default"
+    },
+    {
+      "id": "ev-1795715365218-250",
+      "ts": "2026-11-26T17:49:25.218Z",
+      "userId": "anonymous",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "session-default"
+    },
+    {
+      "id": "ev-1795716136985-222",
+      "ts": "2026-11-26T18:02:16.985Z",
+      "userId": "anonymous",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136986-429",
+      "ts": "2026-11-26T18:02:16.986Z",
+      "userId": "anonymous",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136987-818",
+      "ts": "2026-11-26T18:02:16.987Z",
+      "userId": "anonymous",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136988-996",
+      "ts": "2026-11-26T18:02:16.988Z",
+      "userId": "anonymous",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136989-712",
+      "ts": "2026-11-26T18:02:16.989Z",
+      "userId": "anonymous",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136990-715",
+      "ts": "2026-11-26T18:02:16.990Z",
+      "userId": "anonymous",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136991-906",
+      "ts": "2026-11-26T18:02:16.991Z",
+      "userId": "anonymous",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136992-581",
+      "ts": "2026-11-26T18:02:16.992Z",
+      "userId": "anonymous",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136997-493",
+      "ts": "2026-11-26T18:02:16.997Z",
+      "userId": "anonymous",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716136999-12",
+      "ts": "2026-11-26T18:02:16.999Z",
+      "userId": "anonymous",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137000-189",
+      "ts": "2026-11-26T18:02:17.000Z",
+      "userId": "anonymous",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137002-285",
+      "ts": "2026-11-26T18:02:17.002Z",
+      "userId": "anonymous",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137003-561",
+      "ts": "2026-11-26T18:02:17.003Z",
+      "userId": "anonymous",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137004-374",
+      "ts": "2026-11-26T18:02:17.004Z",
+      "userId": "anonymous",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137005-263",
+      "ts": "2026-11-26T18:02:17.005Z",
+      "userId": "anonymous",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716137007-120",
+      "ts": "2026-11-26T18:02:17.007Z",
+      "userId": "anonymous",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146081-926",
+      "ts": "2026-11-26T18:02:26.081Z",
+      "userId": "sess-9z4dxiu-1795716136950",
+      "productId": "prod-11",
+      "type": "add_to_cart",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146085-649",
+      "ts": "2026-11-26T18:02:26.085Z",
+      "userId": "anonymous",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146086-256",
+      "ts": "2026-11-26T18:02:26.086Z",
+      "userId": "anonymous",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146087-76",
+      "ts": "2026-11-26T18:02:26.087Z",
+      "userId": "anonymous",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146088-662",
+      "ts": "2026-11-26T18:02:26.088Z",
+      "userId": "anonymous",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146089-187",
+      "ts": "2026-11-26T18:02:26.089Z",
+      "userId": "anonymous",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146090-315",
+      "ts": "2026-11-26T18:02:26.090Z",
+      "userId": "anonymous",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146091-232",
+      "ts": "2026-11-26T18:02:26.091Z",
+      "userId": "anonymous",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716146092-70",
+      "ts": "2026-11-26T18:02:26.092Z",
+      "userId": "anonymous",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244950-618",
+      "ts": "2026-11-26T18:04:04.950Z",
+      "userId": "sess-9z4dxiu-1795716136950",
+      "productId": "prod-11",
+      "type": "purchase",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244954-968",
+      "ts": "2026-11-26T18:04:04.954Z",
+      "userId": "anonymous",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244955-101",
+      "ts": "2026-11-26T18:04:04.955Z",
+      "userId": "anonymous",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244957-644",
+      "ts": "2026-11-26T18:04:04.957Z",
+      "userId": "anonymous",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244958-616",
+      "ts": "2026-11-26T18:04:04.958Z",
+      "userId": "anonymous",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244959-879",
+      "ts": "2026-11-26T18:04:04.959Z",
+      "userId": "anonymous",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244959-515",
+      "ts": "2026-11-26T18:04:04.959Z",
+      "userId": "anonymous",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244961-548",
+      "ts": "2026-11-26T18:04:04.961Z",
+      "userId": "anonymous",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716244962-431",
+      "ts": "2026-11-26T18:04:04.962Z",
+      "userId": "anonymous",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254967-255",
+      "ts": "2026-11-26T18:04:14.967Z",
+      "userId": "usr-admin",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254968-720",
+      "ts": "2026-11-26T18:04:14.968Z",
+      "userId": "usr-admin",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254969-974",
+      "ts": "2026-11-26T18:04:14.969Z",
+      "userId": "usr-admin",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254971-506",
+      "ts": "2026-11-26T18:04:14.971Z",
+      "userId": "usr-admin",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254972-577",
+      "ts": "2026-11-26T18:04:14.972Z",
+      "userId": "usr-admin",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254973-511",
+      "ts": "2026-11-26T18:04:14.973Z",
+      "userId": "usr-admin",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254974-365",
+      "ts": "2026-11-26T18:04:14.974Z",
+      "userId": "usr-admin",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254975-638",
+      "ts": "2026-11-26T18:04:14.975Z",
+      "userId": "usr-admin",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254979-848",
+      "ts": "2026-11-26T18:04:14.979Z",
+      "userId": "usr-admin",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254980-486",
+      "ts": "2026-11-26T18:04:14.980Z",
+      "userId": "usr-admin",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254981-245",
+      "ts": "2026-11-26T18:04:14.981Z",
+      "userId": "usr-admin",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254982-395",
+      "ts": "2026-11-26T18:04:14.982Z",
+      "userId": "usr-admin",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254984-47",
+      "ts": "2026-11-26T18:04:14.984Z",
+      "userId": "usr-admin",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254985-783",
+      "ts": "2026-11-26T18:04:14.985Z",
+      "userId": "usr-admin",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254986-870",
+      "ts": "2026-11-26T18:04:14.986Z",
+      "userId": "usr-admin",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716254987-740",
+      "ts": "2026-11-26T18:04:14.987Z",
+      "userId": "usr-admin",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418767-414",
+      "ts": "2026-11-26T18:06:58.767Z",
+      "userId": "usr-admin",
+      "productId": "prod-12",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418768-235",
+      "ts": "2026-11-26T18:06:58.768Z",
+      "userId": "usr-admin",
+      "productId": "prod-2",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418769-459",
+      "ts": "2026-11-26T18:06:58.769Z",
+      "userId": "usr-admin",
+      "productId": "prod-5",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418770-394",
+      "ts": "2026-11-26T18:06:58.770Z",
+      "userId": "usr-admin",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418771-603",
+      "ts": "2026-11-26T18:06:58.771Z",
+      "userId": "usr-admin",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418772-988",
+      "ts": "2026-11-26T18:06:58.772Z",
+      "userId": "usr-admin",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418773-850",
+      "ts": "2026-11-26T18:06:58.773Z",
+      "userId": "usr-admin",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418774-835",
+      "ts": "2026-11-26T18:06:58.774Z",
+      "userId": "usr-admin",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418775-501",
+      "ts": "2026-11-26T18:06:58.775Z",
+      "userId": "usr-admin",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716418776-39",
+      "ts": "2026-11-26T18:06:58.776Z",
+      "userId": "usr-admin",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422365-79",
+      "ts": "2026-11-26T18:07:02.365Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422367-447",
+      "ts": "2026-11-26T18:07:02.367Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-9",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422368-302",
+      "ts": "2026-11-26T18:07:02.368Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422369-306",
+      "ts": "2026-11-26T18:07:02.369Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422370-734",
+      "ts": "2026-11-26T18:07:02.370Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422371-871",
+      "ts": "2026-11-26T18:07:02.371Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-5",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422372-723",
+      "ts": "2026-11-26T18:07:02.372Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-13",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422373-226",
+      "ts": "2026-11-26T18:07:02.373Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422378-341",
+      "ts": "2026-11-26T18:07:02.378Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422380-685",
+      "ts": "2026-11-26T18:07:02.380Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422381-175",
+      "ts": "2026-11-26T18:07:02.381Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422382-553",
+      "ts": "2026-11-26T18:07:02.382Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422383-489",
+      "ts": "2026-11-26T18:07:02.383Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422385-973",
+      "ts": "2026-11-26T18:07:02.385Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-7",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422386-340",
+      "ts": "2026-11-26T18:07:02.386Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716422387-250",
+      "ts": "2026-11-26T18:07:02.387Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499696-396",
+      "ts": "2026-11-26T18:08:19.696Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "add_to_cart",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499701-763",
+      "ts": "2026-11-26T18:08:19.701Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499703-816",
+      "ts": "2026-11-26T18:08:19.703Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499704-964",
+      "ts": "2026-11-26T18:08:19.704Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-9",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499706-558",
+      "ts": "2026-11-26T18:08:19.706Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499707-223",
+      "ts": "2026-11-26T18:08:19.707Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499708-731",
+      "ts": "2026-11-26T18:08:19.708Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499709-448",
+      "ts": "2026-11-26T18:08:19.709Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716499710-896",
+      "ts": "2026-11-26T18:08:19.710Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500391-593",
+      "ts": "2026-11-26T18:08:20.391Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "add_to_cart",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500396-777",
+      "ts": "2026-11-26T18:08:20.396Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500397-755",
+      "ts": "2026-11-26T18:08:20.397Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500398-299",
+      "ts": "2026-11-26T18:08:20.398Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-9",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500399-76",
+      "ts": "2026-11-26T18:08:20.399Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500400-758",
+      "ts": "2026-11-26T18:08:20.400Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500401-765",
+      "ts": "2026-11-26T18:08:20.401Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500402-135",
+      "ts": "2026-11-26T18:08:20.402Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716500403-754",
+      "ts": "2026-11-26T18:08:20.403Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504436-436",
+      "ts": "2026-11-26T18:08:24.436Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "purchase",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504437-998",
+      "ts": "2026-11-26T18:08:24.437Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "purchase",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504442-114",
+      "ts": "2026-11-26T18:08:24.442Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504443-345",
+      "ts": "2026-11-26T18:08:24.443Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504444-394",
+      "ts": "2026-11-26T18:08:24.444Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-9",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504445-517",
+      "ts": "2026-11-26T18:08:24.445Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504446-751",
+      "ts": "2026-11-26T18:08:24.446Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504448-475",
+      "ts": "2026-11-26T18:08:24.448Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504449-864",
+      "ts": "2026-11-26T18:08:24.449Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716504450-187",
+      "ts": "2026-11-26T18:08:24.450Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512290-107",
+      "ts": "2026-11-26T18:08:32.290Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512291-894",
+      "ts": "2026-11-26T18:08:32.291Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-4",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512293-781",
+      "ts": "2026-11-26T18:08:32.293Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-9",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512294-703",
+      "ts": "2026-11-26T18:08:32.294Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512296-801",
+      "ts": "2026-11-26T18:08:32.296Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512297-178",
+      "ts": "2026-11-26T18:08:32.297Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512299-90",
+      "ts": "2026-11-26T18:08:32.299Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-6",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512300-831",
+      "ts": "2026-11-26T18:08:32.300Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-8",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512304-718",
+      "ts": "2026-11-26T18:08:32.304Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-11",
+      "type": "view",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512307-310",
+      "ts": "2026-11-26T18:08:32.307Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-12",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512308-136",
+      "ts": "2026-11-26T18:08:32.308Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-1",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512310-577",
+      "ts": "2026-11-26T18:08:32.310Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-3",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512311-937",
+      "ts": "2026-11-26T18:08:32.311Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-2",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512312-633",
+      "ts": "2026-11-26T18:08:32.312Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-16",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    },
+    {
+      "id": "ev-1795716512313-144",
+      "ts": "2026-11-26T18:08:32.313Z",
+      "userId": "usr-shopper2",
+      "productId": "prod-5",
+      "type": "rec_impression",
+      "sessionId": "sess-9z4dxiu-1795716136950"
+    }
+  ],
+  "metrics": {
+    "recImpressions": 599,
+    "recClicks": 124,
+    "totalSales": 3246.9500000000003
+  }
+}
