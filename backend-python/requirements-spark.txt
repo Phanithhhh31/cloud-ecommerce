@@ -1,0 +1,4 @@
+# Optional PySpark dependencies for offline batch training (train_als_spark.py)
+# Note: Keep separate from requirements.txt because Vercel Serverless runtimes
+# do not bundle a Java VM (JVM) and enforce a 250MB package limit.
+pyspark>=3.5.0

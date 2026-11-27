@@ -4,6 +4,7 @@ import jwt from 'jsonwebtoken';
 import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';
 import path from 'path';
+import fs from 'fs';
 import { fileURLToPath } from 'url';
 import { Database } from './db.js';
 import { HybridRecommender } from './recommender.js';
@@ -529,18 +530,24 @@ app.post('/api/admin/train-recommender', requireAdmin, (req, res) => {
   });
 });
 
-// Serve frontend static build in production
-app.use(express.static(distPath));
-app.use((req, res, next) => {
-  if (req.path.startsWith('/api')) return next();
-  res.sendFile(path.join(distPath, 'index.html'));
-});
+// Serve frontend static build if distPath exists (e.g. standalone Node run)
+if (fs.existsSync(distPath)) {
+  app.use(express.static(distPath));
+  app.use((req, res, next) => {
+    if (req.path.startsWith('/api')) return next();
+    res.sendFile(path.join(distPath, 'index.html'));
+  });
+}
 
-// Start Server
-app.listen(PORT, () => {
-  console.log(`=======================================================`);
-  console.log(`Cloud E-Commerce AI Platform API running on port ${PORT}`);
-  console.log(`FastAPI / Express API: http://localhost:${PORT}/api/health`);
-  console.log(`Storefront Database initialized & seeded with public dataset.`);
-  console.log(`=======================================================`);
-});
+// Start Server when run directly
+if (process.env.NODE_ENV !== 'production' || !process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`=======================================================`);
+    console.log(`Cloud E-Commerce AI Platform API running on port ${PORT}`);
+    console.log(`FastAPI / Express API: http://localhost:${PORT}/api/health`);
+    console.log(`Storefront Database initialized & seeded with public dataset.`);
+    console.log(`=======================================================`);
+  });
+}
+
+export default app;

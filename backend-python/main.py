@@ -29,6 +29,7 @@ app.add_middleware(
 session_cache: Dict[str, List[str]] = {}
 
 @app.get("/api/health")
+@app.get("/api/py/health")
 def health_check():
     return {
         "status": "healthy",
@@ -50,6 +51,7 @@ class EventItem(BaseModel):
     userId: Optional[str] = None
 
 @app.post("/api/events")
+@app.post("/api/py/events")
 def log_event(event: EventItem, x_session_id: Optional[str] = Header(None)):
     sid = x_session_id or event.sessionId or "session-default"
     if event.type == "view":
@@ -62,6 +64,7 @@ def log_event(event: EventItem, x_session_id: Optional[str] = Header(None)):
     return {"success": True, "event_logged": event.dict(), "session_window_size": len(session_cache.get(sid, []))}
 
 @app.get("/api/recommendations")
+@app.get("/api/py/recommendations")
 def get_recommendations(
     productId: Optional[str] = None,
     category: Optional[str] = None,
@@ -82,6 +85,7 @@ def get_recommendations(
     }
 
 @app.get("/api/admin/analytics")
+@app.get("/api/py/admin/analytics")
 def get_analytics():
     return {
         "ctr": "25.6%",
